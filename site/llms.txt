@@ -6,7 +6,7 @@ Language: English. Location: White City, Baku, Azerbaijan. Prices are not publis
 
 ## Page
 
-- [Turquoise — Natural-stone jewellery in Baku](https://mmsalahova-ux.github.io/turquoise/): the whole site is this single page.
+- [Turquoise — Natural-stone jewellery in Baku](https://turquoise-store-seven.vercel.app/): the whole site is this single page.
 
 ## The pairing
 
