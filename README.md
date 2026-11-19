@@ -16,7 +16,7 @@
 
 ## Публикация
 
-Сайт размещён на Vercel: https://turquoise-store-seven.vercel.app/
+Сайт размещён на Vercel: https://turquoise-baku.vercel.app/
 
 Каждое изменение в ветке `main` публикуется автоматически.
 

@@ -22,7 +22,7 @@ Claude разрешено работать в этом репозитории: �
 ## Публикация (Vercel)
 
 - Проект Vercel: `turquoise-store` (команда `maryams-projects3`, тариф Hobby — личное тестирование, некоммерческое).
-- Адрес сайта: https://turquoise-store-seven.vercel.app/
+- Адрес сайта: https://turquoise-baku.vercel.app/
 - Любой push в ветку `main` автоматически публикует сайт. Pull request получает отдельную ссылку для предпросмотра.
 - Настройки проекта: Root Directory = `site`, Framework = Other, без команды сборки (сайт уже собран).
 - Коммиты подписываются автором `mmsalahova-ux <mmsalahova@gmail.com>`: на Hobby Vercel публикует из приватного репозитория только коммиты владельца аккаунта.
